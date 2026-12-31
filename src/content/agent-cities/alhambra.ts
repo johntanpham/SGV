@@ -14,7 +14,7 @@ export const alhambra: AgentCity = {
   ],
   en: {
     title: 'Realtor in Alhambra, CA | Buyer’s and Seller’s Agent',
-    description: 'Realtor in Alhambra, CA: Bao Nguyen is a buyer’s and seller’s agent who speaks Vietnamese. Old-house checks, historic home rules and selling paperwork.',
+    description: 'Realtor in Alhambra, CA. Bao Nguyen helps you buy or sell a home in English or Vietnamese. See home styles by tract, historic rules and seller paperwork.',
     h1: 'Realtor in Alhambra, CA',
     lead: 'Realtor in Alhambra, CA, Bao Nguyen works as a buyer’s agent and a seller’s agent, in English or Tiếng Việt. He is a broker associate and a licensed loan officer, so he can also arrange the mortgage if you want him to.',
     points: [
@@ -39,24 +39,24 @@ export const alhambra: AgentCity = {
       },
       {
         kind: 'section',
-        h2: 'What your buyer’s agent checks on an Alhambra house',
+        h2: 'Buying in Alhambra: what to check',
         list: [
-          'Historic status. The city’s survey flagged 345 individual properties and eight possible historic districts. If a house is on the inventory, a remodel can trigger a historic review, so Bao looks it up before you offer.',
+          'Historic status. The city’s survey flagged 345 individual properties and eight possible historic districts. If a house is on the inventory, a remodel can trigger a historic review, so look it up before you make an offer.',
           'Age of the systems. In a 1930s house, ask your inspector about wiring, sewer line, foundation bolting and roof.',
-          'Permits. Bao asks for records on additions, garage conversions and ADUs.',
-          'Condo papers. He reads the HOA budget, reserves and rules, and checks early that your loan type works for the building.',
+          'Permits. Ask for records on additions, garage conversions and ADUs.',
+          'Condo papers. Read the HOA budget, reserves and rules, and find out early whether your loan type works for the building.',
         ],
         link: { href: '/real-estate/buy/', label: 'How Bao works with buyers' },
       },
       { kind: 'cta', text: 'Found a house in Alhambra? Text Bao the address.' },
       {
         kind: 'section',
-        h2: 'What your seller’s agent handles',
+        h2: 'Selling in Alhambra: price and paperwork',
         list: [
           'Price: based on recent sales of similar homes nearby. For a rough starting point, the Census puts the median Alhambra home value at $857,800 (2020–2024), but tract, condition and permits move the number.',
           'Built before 1960: state law calls for a strapped water heater, an earthquake risk disclosure and the state’s earthquake safety guide for the buyer.',
           'Built before 1978: federal law calls for a lead-based paint disclosure.',
-          'Original details: windows, tile and built-ins get photographed and named in the listing. Bao talks through what to repair and what to leave alone.',
+          'Original details: if the house still has its first windows, tile or built-ins, talk with your agent before replacing them. Bao helps you decide which repairs pay off and which to skip.',
         ],
         link: { href: '/real-estate/sell/', label: 'How Bao works with sellers' },
       },
@@ -68,7 +68,7 @@ export const alhambra: AgentCity = {
       {
         kind: 'section',
         h2: 'Working with a Vietnamese-speaking agent',
-        p: ['Bao can go through the purchase agreement, inspection report and closing papers in Vietnamese, with parents or relatives on the call if they are helping you decide. His office is in West Covina, and he often meets clients at their home or by phone.'],
+        p: ['Bao can go through the purchase agreement, inspection report and closing papers in Vietnamese. His office is in West Covina, and he often meets clients at their home or by phone.'],
       },
     ],
     faqH2: 'Alhambra buyer and seller questions',
@@ -82,7 +82,7 @@ export const alhambra: AgentCity = {
   },
   vi: {
     title: 'Realtor người Việt ở Alhambra, CA | Mua và bán nhà',
-    description: 'Realtor người Việt ở Alhambra, CA: Bao Nguyen giúp bạn mua hoặc bán nhà, kiểm tra nhà cũ, quy định nhà lịch sử và giấy tờ, giải thích bằng tiếng Việt.',
+    description: 'Realtor người Việt ở Alhambra, CA. Bao Nguyen giúp bạn mua hoặc bán nhà bằng tiếng Việt. Xem kiểu nhà từng khu, quy định nhà lịch sử và giấy tờ khi bán.',
     h1: 'Realtor người Việt ở Alhambra, CA',
     lead: 'Realtor người Việt ở Alhambra, CA, Bao Nguyen đại diện cho người mua hoặc người bán nhà, bằng tiếng Việt hoặc tiếng Anh. Anh là broker associate và cũng có giấy phép làm khoản vay, nên có thể lo luôn phần vay tiền nếu bạn muốn.',
     points: [
@@ -107,24 +107,24 @@ export const alhambra: AgentCity = {
       },
       {
         kind: 'section',
-        h2: 'Mua nhà ở Alhambra: Bao kiểm tra những gì',
+        h2: 'Mua nhà ở Alhambra: nên kiểm tra những gì',
         list: [
-          'Nhà lịch sử. Khảo sát của thành phố ghi nhận 345 căn riêng lẻ và tám khu có thể là khu lịch sử. Nếu căn nhà nằm trong danh sách, việc sửa nhà có thể phải qua xét duyệt, nên Bao tra trước khi bạn trả giá.',
+          'Nhà lịch sử. Khảo sát của thành phố ghi nhận 345 căn riêng lẻ và tám khu có thể là khu lịch sử. Nếu căn nhà nằm trong danh sách, việc sửa nhà có thể phải qua xét duyệt, nên hãy tra trước khi trả giá.',
           'Tuổi của căn nhà. Với nhà xây thập niên 1930, hãy hỏi người kiểm tra nhà về dây điện, ống cống, móng và mái.',
-          'Giấy phép xây dựng. Bao hỏi hồ sơ của phần xây thêm, garage sửa thành phòng và ADU.',
-          'Giấy tờ condo. Anh đọc ngân sách, quỹ dự trữ và nội quy HOA, và xem sớm loại vay của bạn có dùng được cho tòa nhà đó không.',
+          'Giấy phép xây dựng. Hãy hỏi hồ sơ của phần xây thêm, garage sửa thành phòng và ADU.',
+          'Giấy tờ condo. Nên đọc ngân sách, quỹ dự trữ và nội quy HOA, và hỏi sớm xem loại vay của bạn có dùng được cho tòa nhà đó không.',
         ],
         link: { href: '/vi/real-estate/buy/', label: 'Bao làm việc với người mua thế nào' },
       },
       { kind: 'cta', text: 'Đã thấy căn nhà ưng ý ở Alhambra? Nhắn địa chỉ cho Bao.' },
       {
         kind: 'section',
-        h2: 'Bán nhà ở Alhambra: Bao lo phần nào',
+        h2: 'Bán nhà ở Alhambra: giá và giấy tờ',
         list: [
           'Giá bán: dựa trên những căn tương tự vừa bán gần đó. Để có con số tham khảo, Census ghi giá trị nhà trung vị ở Alhambra là $857,800 (2020–2024), nhưng khu, tình trạng nhà và giấy phép làm giá thay đổi.',
           'Nhà xây trước 1960: luật tiểu bang đòi bình nước nóng phải được cột chắc, kèm bản công bố rủi ro động đất và cuốn hướng dẫn an toàn động đất cho người mua.',
           'Nhà xây trước 1978: luật liên bang đòi bản công bố về sơn có chì.',
-          'Chi tiết nguyên bản: cửa sổ, gạch và tủ âm tường được chụp hình và ghi rõ trong tin đăng. Bao bàn với bạn nên sửa gì và nên để nguyên gì.',
+          'Chi tiết nguyên bản: nếu nhà còn cửa sổ, gạch hoặc tủ âm tường từ lúc mới xây, hãy hỏi agent trước khi thay. Bao giúp bạn quyết định sửa gì đáng tiền và bỏ qua gì.',
         ],
         link: { href: '/vi/real-estate/sell/', label: 'Bao làm việc với người bán thế nào' },
       },
@@ -136,7 +136,7 @@ export const alhambra: AgentCity = {
       {
         kind: 'section',
         h2: 'Làm việc bằng tiếng Việt',
-        p: ['Bao có thể đọc cùng bạn hợp đồng mua bán, báo cáo kiểm tra nhà và giấy tờ đóng escrow bằng tiếng Việt, có cha mẹ hoặc người thân cùng nghe nếu họ giúp bạn quyết định. Văn phòng ở West Covina, và Bao thường gặp khách tại nhà hoặc qua điện thoại.'],
+        p: ['Bao có thể đọc cùng bạn hợp đồng mua bán, báo cáo kiểm tra nhà và giấy tờ đóng escrow bằng tiếng Việt. Văn phòng ở West Covina, và Bao thường gặp khách tại nhà hoặc qua điện thoại.'],
       },
     ],
     faqH2: 'Câu hỏi khi mua bán nhà ở Alhambra',
