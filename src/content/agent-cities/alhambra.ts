@@ -1,0 +1,151 @@
+import type { AgentCity } from './types';
+
+export const alhambra: AgentCity = {
+  slug: 'alhambra',
+  name: 'Alhambra',
+  checked: '2026-12-30',
+  sources: [
+    { name: 'City of Alhambra, historic preservation FAQ (Dec 2025)', url: 'https://www.alhambraca.gov/DocumentCenter/View/7260' },
+    { name: 'Alhambra Historical Society, neighborhoods', url: 'https://sites.google.com/view/discoveralhambrahistory/home/resources/about-alhambra/alhambras-neighborhoods' },
+    { name: 'California Homeowner’s Guide to Earthquake Safety', url: 'https://earthquake.ca.gov/wp-content/uploads/sites/8/2022/12/20-01_hog-1.pdf' },
+    { name: 'California Department of Public Health, lead disclosure', url: 'https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/CLPPB/Pages/LRCrealdisc.aspx' },
+    { name: 'U.S. Census QuickFacts', url: 'https://www.census.gov/quickfacts/' },
+    { name: 'Wikipedia, Alhambra, California', url: 'https://en.wikipedia.org/wiki/Alhambra,_California' },
+  ],
+  en: {
+    title: 'Realtor in Alhambra, CA | Buyer’s and Seller’s Agent',
+    description: 'Realtor in Alhambra, CA: Bao Nguyen is a buyer’s and seller’s agent who speaks Vietnamese. Old-house checks, historic home rules and selling paperwork.',
+    h1: 'Realtor in Alhambra, CA',
+    lead: 'Realtor in Alhambra, CA, Bao Nguyen works as a buyer’s agent and a seller’s agent, in English or Tiếng Việt. He is a broker associate and a licensed loan officer, so he can also arrange the mortgage if you want him to.',
+    points: [
+      'Buying: tours, offers, inspections and escrow.',
+      'Selling: pricing, prep, MLS listing and negotiation.',
+      'Vietnamese-speaking: contracts and disclosures explained line by line.',
+    ],
+    blocks: [
+      {
+        kind: 'rows',
+        h2: 'Alhambra homes, tract by tract',
+        p: ['Alhambra became a city in 1903 and took its name from Washington Irving’s book Tales of the Alhambra. House styles tend to follow the tract:'],
+        rows: [
+          { name: 'Bean Tract', where: 'Northeast tip', detail: 'Mostly 1930s and 40s Colonial and Tudor Revival, on Jacob Bean’s old orchard land' },
+          { name: 'Lindaraxa', where: 'North', detail: '1920s Spanish, English cottage and storybook houses' },
+          { name: 'Emery Park', where: 'West edge', detail: 'Spanish Colonial, Pueblo Revival and storybook cottages' },
+          { name: 'Mayfair', where: 'South', detail: '1930s Tudor, Spanish and Cape Cod Revival' },
+          { name: 'Midwick', where: 'Southwest corner', detail: '1940s homes named for the Midwick Country Club' },
+          { name: 'Airport Tract', where: 'Southeast', detail: 'Minimal Traditional houses, a style common after World War II, on the old Alhambra Airport site' },
+        ],
+        after: 'Condos and apartments are concentrated downtown, around Main Street and Garfield Avenue.',
+      },
+      {
+        kind: 'section',
+        h2: 'What your buyer’s agent checks on an Alhambra house',
+        list: [
+          'Historic status. The city’s survey flagged 345 individual properties and eight possible historic districts. If a house is on the inventory, a remodel can trigger a historic review, so Bao looks it up before you offer.',
+          'Age of the systems. In a 1930s house, ask your inspector about wiring, sewer line, foundation bolting and roof.',
+          'Permits. Bao asks for records on additions, garage conversions and ADUs.',
+          'Condo papers. He reads the HOA budget, reserves and rules, and checks early that your loan type works for the building.',
+        ],
+        link: { href: '/real-estate/buy/', label: 'How Bao works with buyers' },
+      },
+      { kind: 'cta', text: 'Found a house in Alhambra? Text Bao the address.' },
+      {
+        kind: 'section',
+        h2: 'What your seller’s agent handles',
+        list: [
+          'Price: based on recent sales of similar homes nearby. For a rough starting point, the Census puts the median Alhambra home value at $857,800 (2020–2024), but tract, condition and permits move the number.',
+          'Built before 1960: state law calls for a strapped water heater, an earthquake risk disclosure and the state’s earthquake safety guide for the buyer.',
+          'Built before 1978: federal law calls for a lead-based paint disclosure.',
+          'Original details: windows, tile and built-ins get photographed and named in the listing. Bao talks through what to repair and what to leave alone.',
+        ],
+        link: { href: '/real-estate/sell/', label: 'How Bao works with sellers' },
+      },
+      {
+        kind: 'section',
+        h2: 'Owning a designated historic home',
+        p: ['Alhambra adopted its Historic Preservation Ordinance in 2025, and it includes a Mills Act program. An owner of a designated property can apply for a contract that may lower the property tax bill in return for a 10-year work plan.', 'The contract stays with the house when it sells. If you are buying one, ask to read it first; if you are selling one, have it ready.'],
+      },
+      {
+        kind: 'section',
+        h2: 'Working with a Vietnamese-speaking agent',
+        p: ['Bao can go through the purchase agreement, inspection report and closing papers in Vietnamese, with parents or relatives on the call if they are helping you decide. His office is in West Covina, and he often meets clients at their home or by phone.'],
+      },
+    ],
+    faqH2: 'Alhambra buyer and seller questions',
+    faq: [
+      ['Is Bao an agent or a broker?', 'He holds a California broker license (DRE #02014645) and works as a broker associate under Virchu Financial & Investment, the brokerage. You deal with Bao directly.'],
+      ['Can I remodel an older house in Alhambra?', 'Usually, but check the city’s Historic Resources Inventory first. Being on the survey is only information until you propose a major or minor alteration, and then the city assesses the property.'],
+      ['Do I have to use Bao for the loan too?', 'No. You can hire him as your agent and borrow from any lender.'],
+      ['Which parts of Alhambra does he cover?', 'All of it, in both ZIP codes: 91801 and 91803.'],
+    ],
+    ctaEnd: 'Buying or selling in Alhambra',
+  },
+  vi: {
+    title: 'Realtor người Việt ở Alhambra, CA | Mua và bán nhà',
+    description: 'Realtor người Việt ở Alhambra, CA: Bao Nguyen giúp bạn mua hoặc bán nhà, kiểm tra nhà cũ, quy định nhà lịch sử và giấy tờ, giải thích bằng tiếng Việt.',
+    h1: 'Realtor người Việt ở Alhambra, CA',
+    lead: 'Realtor người Việt ở Alhambra, CA, Bao Nguyen đại diện cho người mua hoặc người bán nhà, bằng tiếng Việt hoặc tiếng Anh. Anh là broker associate và cũng có giấy phép làm khoản vay, nên có thể lo luôn phần vay tiền nếu bạn muốn.',
+    points: [
+      'Mua nhà: đi xem nhà, trả giá, kiểm tra nhà và escrow.',
+      'Bán nhà: định giá, chuẩn bị, đăng MLS và thương lượng.',
+      'Giấy tờ: hợp đồng và các bản công bố được giải thích từng phần bằng tiếng Việt.',
+    ],
+    blocks: [
+      {
+        kind: 'rows',
+        h2: 'Nhà ở Alhambra theo từng khu',
+        p: ['Alhambra thành lập thành phố năm 1903, lấy tên từ cuốn Tales of the Alhambra của nhà văn Washington Irving. Kiểu nhà thường tùy theo khu được xây:'],
+        rows: [
+          { name: 'Bean Tract', where: 'Góc đông bắc', detail: 'Phần lớn xây thập niên 1930 và 1940, kiểu Colonial và Tudor Revival, trên đất vườn cây cũ của ông Jacob Bean' },
+          { name: 'Lindaraxa', where: 'Phía bắc', detail: 'Nhà thập niên 1920 kiểu Spanish, English cottage và storybook' },
+          { name: 'Emery Park', where: 'Rìa phía tây', detail: 'Kiểu Spanish Colonial, Pueblo Revival và storybook' },
+          { name: 'Mayfair', where: 'Phía nam', detail: 'Nhà thập niên 1930 kiểu Tudor, Spanish và Cape Cod Revival' },
+          { name: 'Midwick', where: 'Góc tây nam', detail: 'Nhà thập niên 1940, đặt tên theo Midwick Country Club' },
+          { name: 'Airport Tract', where: 'Phía đông nam', detail: 'Kiểu Minimal Traditional, phổ biến sau Thế chiến II, trên đất phi trường Alhambra cũ' },
+        ],
+        after: 'Condo và chung cư tập trung ở khu trung tâm, quanh Main Street và Garfield Avenue.',
+      },
+      {
+        kind: 'section',
+        h2: 'Mua nhà ở Alhambra: Bao kiểm tra những gì',
+        list: [
+          'Nhà lịch sử. Khảo sát của thành phố ghi nhận 345 căn riêng lẻ và tám khu có thể là khu lịch sử. Nếu căn nhà nằm trong danh sách, việc sửa nhà có thể phải qua xét duyệt, nên Bao tra trước khi bạn trả giá.',
+          'Tuổi của căn nhà. Với nhà xây thập niên 1930, hãy hỏi người kiểm tra nhà về dây điện, ống cống, móng và mái.',
+          'Giấy phép xây dựng. Bao hỏi hồ sơ của phần xây thêm, garage sửa thành phòng và ADU.',
+          'Giấy tờ condo. Anh đọc ngân sách, quỹ dự trữ và nội quy HOA, và xem sớm loại vay của bạn có dùng được cho tòa nhà đó không.',
+        ],
+        link: { href: '/vi/real-estate/buy/', label: 'Bao làm việc với người mua thế nào' },
+      },
+      { kind: 'cta', text: 'Đã thấy căn nhà ưng ý ở Alhambra? Nhắn địa chỉ cho Bao.' },
+      {
+        kind: 'section',
+        h2: 'Bán nhà ở Alhambra: Bao lo phần nào',
+        list: [
+          'Giá bán: dựa trên những căn tương tự vừa bán gần đó. Để có con số tham khảo, Census ghi giá trị nhà trung vị ở Alhambra là $857,800 (2020–2024), nhưng khu, tình trạng nhà và giấy phép làm giá thay đổi.',
+          'Nhà xây trước 1960: luật tiểu bang đòi bình nước nóng phải được cột chắc, kèm bản công bố rủi ro động đất và cuốn hướng dẫn an toàn động đất cho người mua.',
+          'Nhà xây trước 1978: luật liên bang đòi bản công bố về sơn có chì.',
+          'Chi tiết nguyên bản: cửa sổ, gạch và tủ âm tường được chụp hình và ghi rõ trong tin đăng. Bao bàn với bạn nên sửa gì và nên để nguyên gì.',
+        ],
+        link: { href: '/vi/real-estate/sell/', label: 'Bao làm việc với người bán thế nào' },
+      },
+      {
+        kind: 'section',
+        h2: 'Nhà được công nhận là lịch sử',
+        p: ['Năm 2025, Alhambra thông qua luật bảo tồn nhà lịch sử, trong đó có chương trình Mills Act. Chủ của căn nhà đã được công nhận có thể nộp đơn xin hợp đồng, có thể giảm thuế nhà đất, đổi lại là kế hoạch bảo trì 10 năm.', 'Hợp đồng đi theo căn nhà khi bán. Nếu mua, bạn nên đọc hợp đồng trước; nếu bán, hãy chuẩn bị sẵn.'],
+      },
+      {
+        kind: 'section',
+        h2: 'Làm việc bằng tiếng Việt',
+        p: ['Bao có thể đọc cùng bạn hợp đồng mua bán, báo cáo kiểm tra nhà và giấy tờ đóng escrow bằng tiếng Việt, có cha mẹ hoặc người thân cùng nghe nếu họ giúp bạn quyết định. Văn phòng ở West Covina, và Bao thường gặp khách tại nhà hoặc qua điện thoại.'],
+      },
+    ],
+    faqH2: 'Câu hỏi khi mua bán nhà ở Alhambra',
+    faq: [
+      ['Bao là agent hay broker?', 'Bao có giấy phép broker của California (DRE #02014645) và làm broker associate tại Virchu Financial & Investment. Bạn làm việc trực tiếp với Bao.'],
+      ['Tôi có được sửa nhà cũ ở Alhambra không?', 'Thường là được, nhưng nên xem danh sách Historic Resources Inventory của thành phố trước. Có tên trong khảo sát chỉ là thông tin, cho đến khi bạn xin sửa đổi lớn hoặc nhỏ thì thành phố mới đánh giá căn nhà.'],
+      ['Tôi có phải vay tiền qua Bao không?', 'Không. Bạn có thể nhờ Bao làm agent và vay ở bất kỳ nơi nào.'],
+      ['Bao phục vụ khu nào ở Alhambra?', 'Toàn thành phố, cả hai mã ZIP 91801 và 91803.'],
+    ],
+    ctaEnd: 'Mua hoặc bán nhà ở Alhambra',
+  },
+};

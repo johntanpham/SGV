@@ -16,3 +16,5 @@ Step 1 (home skeleton). Bao or John: check each item, then mark ✅ or write the
 | 10 | Privacy | Short plain-language policy: no analytics, no cookies, no forms; Cloudflare request logs; California residents may ask for deletion | Written by Claude, not a lawyer. Jade or counsel should approve before relying on it. | ☐ |
 | 11 | Contact | "Please call ahead; Bao often meets clients at their home or by phone." No office hours are listed. | Add hours if Bao keeps regular ones. | ☐ |
 | 12 | Licenses | Lists all three licence holders, with links to the NMLS and DRE records | Jade / O.A.B.M. should confirm this is the disclosure set they want. | ☐ |
+| 13 | /real-estate/alhambra/ (EN + VI) | What Bao does for buyers and sellers: looks up the historic inventory, asks for permit records, reads HOA papers, photographs original details | Describes his service. Bao should confirm he does each one, and correct the Vietnamese. | ☐ |
+| 14 | All "Realtor" pages | The word "Realtor" | It is a trademark for National Association of Realtors members. Confirm Bao is a member; otherwise change to "real estate agent". | ☐ |

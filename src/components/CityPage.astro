@@ -7,6 +7,7 @@ import { loanLimits, hop } from '../data/loan-limits';
 import { agent, formatPhone, telHref } from '../config/site';
 import { t, viPath, checkedOn, type Lang } from '../i18n/strings';
 import { ids, canonicalUrl, faqLd } from '../lib/seo';
+import { agentCityBySlug } from '../content/agent-cities';
 
 interface Props {
   city: City;
@@ -95,6 +96,9 @@ const schema = [
       <h2 id="buy">{c.buyH2}</h2>
       <p>{c.buyP1}</p>
       <p>{c.buyP2}</p>
+      {agentCityBySlug[city.slug] && (
+        <p><a href={p(`/real-estate/${city.slug}/`)}>{lang === 'vi' ? `Realtor người Việt ở ${city.name}` : `Buying or selling: realtor in ${city.name}`} →</a></p>
+      )}
       <p class="source">{c.source}: <a href={hop.source.url} rel="noopener">{hop.source.name}</a> ({checkedOn(hop.checked, lang)}).</p>
     </section>
 

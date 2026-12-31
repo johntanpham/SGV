@@ -5,6 +5,7 @@ import CtaBand from './CtaBand.astro';
 import { serviceContent } from '../content/services';
 import { t, type Lang } from '../i18n/strings';
 import { ids, canonicalUrl, faqLd } from '../lib/seo';
+import { agentCities } from '../content/agent-cities';
 
 interface Props {
   id: 'realtor' | 'sell' | 'buy' | 'loan';
@@ -51,6 +52,7 @@ const schema = [
       <h2 id="related">{c.relatedH2}</h2>
       <ul class="pills">
         {c.related.map((r) => <li><a href={r.href}>{r.label}</a></li>)}
+        {id === 'realtor' && agentCities.map((a) => <li><a href={`${c.path}${a.slug}/`}>{lang === 'vi' ? `Realtor ở ${a.name}` : `${a.name} realtor`}</a></li>)}
       </ul>
     </section>
     <CtaBand text={c.h1} lang={lang} strong />

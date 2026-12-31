@@ -1,0 +1,182 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Faq from './Faq.astro';
+import CtaBand from './CtaBand.astro';
+import type { AgentCity } from '../content/agent-cities/types';
+import { agentCities } from '../content/agent-cities';
+import { citiesBySlug } from '../data/cities';
+import { agent, formatPhone, telHref } from '../config/site';
+import { t, viPath, checkedOn, type Lang } from '../i18n/strings';
+import { ids, canonicalUrl, faqLd } from '../lib/seo';
+
+interface Props {
+  city: AgentCity;
+  lang: Lang;
+}
+const { city, lang } = Astro.props;
+const c = city[lang];
+const tr = t(lang);
+const vi = lang === 'vi';
+const p = (x: string) => (vi ? viPath(x) : x);
+const path = p(`/real-estate/${city.slug}/`);
+const crumbs = [
+  { name: tr.home, path: p('/') },
+  { name: vi ? 'Realtor người Việt' : 'Vietnamese realtor', path: p('/real-estate/') },
+  { name: city.name, path },
+];
+const others = agentCities.filter((x) => x.slug !== city.slug);
+const hasLoanPage = Boolean(citiesBySlug[city.slug]);
+const schema = [
+  {
+    '@type': 'Service',
+    '@id': `${canonicalUrl(path)}#service`,
+    name: c.h1,
+    serviceType: 'Real estate agent',
+    provider: { '@id': ids.agent },
+    areaServed: {
+      '@type': 'City',
+      name: `${city.name}, California`,
+      containedInPlace: { '@type': 'AdministrativeArea', name: 'Los Angeles County, California' },
+    },
+    availableLanguage: ['en', 'vi'],
+    inLanguage: lang,
+  },
+  faqLd(c.faq, lang),
+];
+---
+<BaseLayout title={c.title} description={c.description} path={path} crumbs={crumbs} lang={lang} schema={schema}>
+  <article class="wrap agent-city">
+    <h1>{c.h1.replace(', CA', ',\u00a0CA')}</h1>
+    <p class="lead">{c.lead}</p>
+    <ul class="bullets">{c.points.map((x) => <li>{x}</li>)}</ul>
+    <div class="ctas">
+      <a class="btn btn-primary" href={telHref(agent.phone)}>{tr.call} {formatPhone(agent.phone)}</a>
+      <a class="btn btn-ghost" href={`sms:+1${agent.phone}`}>{tr.text}</a>
+    </div>
+
+    {c.blocks.map((b, i) =>
+      b.kind === 'cta' ? (
+        <CtaBand text={b.text} lang={lang} />
+      ) : (
+        <section aria-labelledby={`s${i}`}>
+          <h2 id={`s${i}`}>{b.h2}</h2>
+          {b.p?.map((x) => <p>{x}</p>)}
+          {b.kind === 'rows' ? (
+            <>
+              <dl class="rows">
+                {b.rows.map((r) => (
+                  <div>
+                    <dt>{r.name} <span>{r.where}</span></dt>
+                    <dd>{r.detail}</dd>
+                  </div>
+                ))}
+              </dl>
+              {b.after && <p>{b.after}</p>}
+            </>
+          ) : (
+            <>
+              {b.list && <ul class="bullets">{b.list.map((x) => <li>{x}</li>)}</ul>}
+              {b.steps && <ol class="bullets">{b.steps.map((x) => <li>{x}</li>)}</ol>}
+              {b.link && <p><a class="more" href={b.link.href}>{b.link.label} →</a></p>}
+            </>
+          )}
+        </section>
+      ),
+    )}
+
+    <Faq heading={c.faqH2} items={c.faq} />
+
+    {(hasLoanPage || others.length > 0) && (
+      <nav class="pills" aria-label={vi ? 'Trang liên quan' : 'Related pages'}>
+        {hasLoanPage && <a href={p(`/areas/${city.slug}/`)}>{vi ? `Vay mua nhà ở ${city.name}` : `${city.name} home loans`}</a>}
+        {others.map((o) => <a href={p(`/real-estate/${o.slug}/`)}>{vi ? `Realtor ở ${o.name}` : `${o.name} realtor`}</a>)}
+      </nav>
+    )}
+
+    <p class="source">
+      {vi ? 'Nguồn' : 'Sources'} ({checkedOn(city.checked, lang)}):{' '}
+      {city.sources.map((s, i) => <>{i > 0 && '; '}<a href={s.url} rel="noopener">{s.name}</a></>)}.
+    </p>
+    <CtaBand text={c.ctaEnd} lang={lang} strong />
+  </article>
+</BaseLayout>
+
+<style>
+  .agent-city {
+    max-width: 52rem;
+    padding-block: 1.5rem 0;
+  }
+  .lead {
+    font-size: 1.1875rem;
+    color: var(--ink-soft);
+  }
+  .bullets {
+    padding-left: 1.25rem;
+  }
+  .bullets li {
+    margin-bottom: 0.5rem;
+  }
+  .ctas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 1.25rem 0;
+  }
+  .rows {
+    margin: 0 0 1rem;
+    border-top: 1px solid var(--sand-200);
+  }
+  .rows > div {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--sand-200);
+  }
+  .rows dt {
+    font-weight: 700;
+    color: var(--jade-900);
+  }
+  .rows dt span {
+    display: block;
+    font-weight: 400;
+    font-size: 0.9375rem;
+    color: var(--ink-soft);
+  }
+  .rows dd {
+    margin: 0.25rem 0 0;
+  }
+  @media (min-width: 40rem) {
+    .rows > div {
+      display: grid;
+      grid-template-columns: 11rem 1fr;
+      gap: 1.5rem;
+    }
+    .rows dd {
+      margin: 0;
+    }
+  }
+  .more {
+    font-weight: 700;
+  }
+  .pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 2rem;
+  }
+  .pills a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 1rem;
+    border-radius: 999px;
+    background: var(--jade-100);
+    color: var(--jade-900);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .source {
+    margin-top: 1.5rem;
+    font-size: 0.875rem;
+    line-height: 1.9;
+    color: var(--ink-soft);
+  }
+</style>
