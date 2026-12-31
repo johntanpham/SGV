@@ -7,7 +7,7 @@ Mortgage searches belong to the existing `/areas/<slug>/` page, so keep loan con
 ## Queue
 | City | Status | Overlap EN / VI |
 |---|---|---|
-| Alhambra | On preview 2026-12-30, waiting for John and Bao | see `node scripts/city-overlap.mjs` |
+| Alhambra | John approved the page 2026-12-30; on preview, waiting for Bao's checks | see `node scripts/city-overlap.mjs` |
 | San Gabriel | todo | |
 | Rosemead | todo | |
 | El Monte | todo | |
@@ -21,7 +21,7 @@ Mortgage searches belong to the existing `/areas/<slug>/` page, so keep loan con
 2. Never invent deals, reviews, years, prices or experience for Bao. He is a "Broker Associate". Never call him a member of a Realtor association unless he confirms it.
 3. H1 is "Realtor in <City>, CA" (Vietnamese: "Realtor người Việt ở <City>, CA"). The intro starts with those same words.
 4. The first 500 words carry the service, the city, buyer and seller help, and the strongest local fact. Whole page under 1,000 words. Bullets over long paragraphs.
-5. New headings, order, bullets and FAQs for each city. `node scripts/city-overlap.mjs` must pass (15% maximum).
+5. New headings, order, bullets and FAQs for each city. `node scripts/city-overlap.mjs` must pass: no page may be more than 10% alike any other page on the site (John's rule, 2026-12-30; lower is better). If it fails, rewrite the shared passages from the new city's facts. Never raise the limit or edit the script to pass.
 6. Fair housing: describe houses, streets, permits and programs. Never describe who lives there by ethnicity, religion or family type, and never call an area safe, or good for a type of person. Vietnamese is described as a language Bao works in.
 7. No interest rates, no "best", no guarantees. No em dashes.
 8. Run the unslop checks, then all tests, then look at phone (390px) and desktop screenshots.
