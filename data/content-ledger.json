@@ -1,7 +1,7 @@
 {
   "https://sangabrielvalleymortgagebroker.com/areas/alhambra/": {
-    "hash": "76799b31e9e43ce5",
-    "lastmod": "2026-11-12"
+    "hash": "ad6db0ce2db269ba",
+    "lastmod": "2026-12-31"
   },
   "https://sangabrielvalleymortgagebroker.com/areas/arcadia/": {
     "hash": "d72f65f2c4f61861",
@@ -40,8 +40,8 @@
     "lastmod": "2026-11-11"
   },
   "https://sangabrielvalleymortgagebroker.com/vi/areas/alhambra/": {
-    "hash": "4ef8b5734f274fea",
-    "lastmod": "2026-11-12"
+    "hash": "6ae70981ca3d6ca9",
+    "lastmod": "2026-12-31"
   },
   "https://sangabrielvalleymortgagebroker.com/vi/areas/arcadia/": {
     "hash": "dce5b6ecca676631",
@@ -88,8 +88,8 @@
     "lastmod": "2026-11-11"
   },
   "https://sangabrielvalleymortgagebroker.com/real-estate/": {
-    "hash": "54eac2ed5202f1fb",
-    "lastmod": "2026-11-11"
+    "hash": "efd688473252835e",
+    "lastmod": "2026-12-31"
   },
   "https://sangabrielvalleymortgagebroker.com/real-estate/sell/": {
     "hash": "8acfe6800c9b3f55",
@@ -104,8 +104,8 @@
     "lastmod": "2026-11-11"
   },
   "https://sangabrielvalleymortgagebroker.com/vi/real-estate/": {
-    "hash": "73970f9e70ad2ef3",
-    "lastmod": "2026-11-11"
+    "hash": "f42087bd04c3e204",
+    "lastmod": "2026-12-31"
   },
   "https://sangabrielvalleymortgagebroker.com/vi/real-estate/sell/": {
     "hash": "12af778993d94293",
@@ -142,5 +142,13 @@
   "https://sangabrielvalleymortgagebroker.com/vi/privacy/": {
     "hash": "6262fe56ab37b56c",
     "lastmod": "2026-11-12"
+  },
+  "https://sangabrielvalleymortgagebroker.com/real-estate/alhambra/": {
+    "hash": "f8793787f840b991",
+    "lastmod": "2026-12-31"
+  },
+  "https://sangabrielvalleymortgagebroker.com/vi/real-estate/alhambra/": {
+    "hash": "16f00b23178573f4",
+    "lastmod": "2026-12-31"
   }
 }
