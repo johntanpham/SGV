@@ -17,4 +17,4 @@ Step 1 (home skeleton). Bao or John: check each item, then mark ✅ or write the
 | 11 | Contact | "Please call ahead; Bao often meets clients at their home or by phone." No office hours are listed. | Add hours if Bao keeps regular ones. | ☐ |
 | 12 | Licenses | Lists all three licence holders, with links to the NMLS and DRE records | Jade / O.A.B.M. should confirm this is the disclosure set they want. | ☐ |
 | 13 | /vi/real-estate/alhambra/ | Vietnamese wording | Bao should read it as a customer would. | ☐ |
-| 14 | All "Realtor" pages | The word "Realtor" | It is a trademark for National Association of Realtors members. Confirm Bao is a member; otherwise change to "real estate agent". | ☐ |
+| 14 | All "Realtor" pages | The word "Realtor" | John confirmed on 2026-12-30 that Bao is a National Association of Realtors member. | ✅ |

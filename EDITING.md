@@ -44,7 +44,7 @@ Wait about a minute, then open https://sgvmb-preview.johnphamtherealtor.workers.
 Cloudflare → Workers & Pages → **sgvmb** → **Deployments** → on an earlier version click **⋯** → **Rollback**.
 
 ## Yearly reminders
-- **Late November:** FHFA publishes next year's loan limits. Update `src/data/loan-limits.ts`, including its `checked` date.
+- **Late November 2027:** FHFA publishes the 2028 loan limits. Update `src/data/loan-limits.ts`, including its `checked` date.
 - **Whenever you change a page in `src/content/info.ts`:** update `UPDATED` at the top so the "Last updated" date stays honest.
 - **If you ever turn on Google Analytics** (`ga4Id` in `src/config/site.ts`): the Privacy page switches its wording automatically; read it once to confirm.
 - **Before Feb 2027:** Bao's and Jade Rose Financial's DRE licences renew. Licence numbers stay the same.
