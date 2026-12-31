@@ -1,15 +1,15 @@
-/** 2026 loan limits for Los Angeles County (one value for every city in the county). */
+/** 2027 loan limits for Los Angeles County (one value for every city in the county). */
 export const loanLimits = {
-  year: 2026,
+  year: 2027,
   county: 'Los Angeles County',
-  conforming: { oneUnit: 1_249_125, twoUnit: 1_599_375, threeUnit: 1_933_200, fourUnit: 2_402_625 },
-  fha: { oneUnit: 1_249_125 },
+  conforming: { oneUnit: 1_283_100, twoUnit: 1_642_875, threeUnit: 1_985_850, fourUnit: 2_468_025 },
+  fha: { oneUnit: 1_283_100 },
   sources: {
-    conforming: { name: 'FHFA, Conforming Loan Limit Values for 2026', url: 'https://www.fhfa.gov/data/conforming-loan-limit' },
+    conforming: { name: 'FHFA, Conforming Loan Limit Values for 2027', url: 'https://www.fhfa.gov/data/conforming-loan-limit' },
     fha: { name: 'HUD, FHA Mortgage Limits', url: 'https://entp.hud.gov/idapp/html/hicostlook.cfm' },
   },
-  /** FHFA usually publishes next year's limits in late November. Update then. Re-checked live 2026-11-11. */
-  checked: '2026-11-11',
+  /** FHFA usually publishes next year's limits in late November. Update then. 2027 values: FHFA release of 2026-11-24 and HUD's county lookup, checked 2026-12-31. In effect from January 1, 2027. */
+  checked: '2026-12-31',
 } as const;
 
 /** LA County Development Authority Home Ownership Program (first-time buyers). */

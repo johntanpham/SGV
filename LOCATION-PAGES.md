@@ -18,7 +18,7 @@ Mortgage searches belong to the existing `/areas/<slug>/` page, so keep loan con
 
 ## Rules
 1. True facts only. Each page needs at least three sourced local facts that change how someone buys or sells there. Start with the city's own website, then Wikipedia (confirm its claims elsewhere when you can). If you cannot find three, skip the city and say so.
-2. Never state what Bao does unless another page of the live site already says it; phrase the rest as advice to the reader ("ask for permit records"). Never invent deals, reviews, years, prices or experience for Bao. He is a "Broker Associate". Never call him a member of a Realtor association unless he confirms it.
+2. Never state what Bao does unless another page of the live site already says it; phrase the rest as advice to the reader ("ask for permit records"). Never invent deals, reviews, years, prices or experience for Bao. He is a "Broker Associate". John confirmed on 2026-12-30 that Bao is a National Association of Realtors member, so "Realtor" is fine.
 3. H1 is "Realtor in <City>, CA" (Vietnamese: "Realtor người Việt ở <City>, CA"). The intro starts with those same words.
 4. The first 500 words carry the service, the city, buyer and seller help, and the strongest local fact. Whole page under 1,000 words. Bullets over long paragraphs.
 5. New headings, order, bullets and FAQs for each city. `node scripts/city-overlap.mjs` must pass: no page may be more than 10% alike any other page on the site (John's rule, 2026-12-30; lower is better). If it fails, rewrite the shared passages from the new city's facts. Never raise the limit or edit the script to pass.

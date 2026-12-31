@@ -5,8 +5,8 @@ Checked 2026-11-10. Re-check the dated items when their source updates.
 ## Loan limits (all cities: Los Angeles County), src/data/loan-limits.ts
 | Fact | Value | Source | Update when |
 |---|---|---|---|
-| 2026 conforming limit, 1 unit | $1,249,125 | FHFA 2026 Conforming Loan Limit Values | FHFA announces 2027 limits (expected late Nov 2026) |
-| 2026 FHA limit, 1 unit | $1,249,125 | HUD FHA Mortgage Limits | HUD announces 2027 limits |
+| 2027 conforming limit, 1 unit | $1,283,100 | FHFA 2027 Conforming Loan Limit Values (checked 2026-12-31) | FHFA announces 2028 limits (expected late Nov 2027) |
+| 2027 FHA limit, 1 unit | $1,283,100 | HUD FHA Mortgage Limits (checked 2026-12-31) | HUD announces 2028 limits |
 | LACDA HOP80 / HOP120 max | $100,000 / $85,000 | lacda.org HOP eligibility page | Quarterly |
 | HOP participating cities (47) | Arcadia, San Gabriel, Temple City yes; Alhambra, Monterey Park, Rosemead, El Monte, West Covina no | lacda.org "Find a Home Within an Eligible Area" | Quarterly |
 | CalHFA MyHome | up to 3.5% | calhfa.ca.gov | Quarterly |
