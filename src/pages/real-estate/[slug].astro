@@ -1,0 +1,10 @@
+---
+import AgentCityPage from '../../components/AgentCityPage.astro';
+import { agentCities } from '../../content/agent-cities';
+import type { AgentCity } from '../../content/agent-cities/types';
+export function getStaticPaths() {
+  return agentCities.map((city) => ({ params: { slug: city.slug }, props: { city } }));
+}
+const { city } = Astro.props as { city: AgentCity };
+---
+<AgentCityPage city={city} lang="en" />

@@ -34,6 +34,7 @@ Wait about a minute, then open https://sgvmb-preview.johnphamtherealtor.workers.
 | City facts (population, home values, ZIPs, intro sentence) | `src/data/cities.ts` |
 | City page wording (all cities at once) | `src/i18n/city-copy.ts` |
 | Realtor, seller's agent, buyer's agent and loan officer pages (both languages) | `src/content/services.ts` |
+| Realtor page for one city (both languages) | `src/content/agent-cities/<city>.ts` |
 | Buttons, footer and disclaimer wording (both languages) | `src/i18n/strings.ts` |
 | About Bao, Contact, Licenses and Privacy pages (both languages) | `src/content/info.ts` |
 | Loan limits, LA County program amounts (and the "checked" date shown next to them) | `src/data/loan-limits.ts` |
