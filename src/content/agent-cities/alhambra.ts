@@ -16,7 +16,7 @@ export const alhambra: AgentCity = {
     title: 'Realtor in Alhambra, CA | Buyer’s and Seller’s Agent',
     description: 'Realtor in Alhambra, CA. Bao Nguyen helps you buy or sell a home in English or Vietnamese. See home styles by tract, historic rules and seller paperwork.',
     h1: 'Realtor in Alhambra, CA',
-    lead: 'Realtor in Alhambra, CA, Bao Nguyen works as a buyer’s agent and a seller’s agent, in English or Tiếng Việt. He is a broker associate and a licensed loan officer, so he can also arrange the mortgage if you want him to.',
+    lead: 'Realtor in Alhambra, CA, Bao Nguyen is a real estate agent for buyers and sellers, in English or Tiếng Việt. He is a broker associate and a licensed loan officer, so he can also arrange the mortgage if you want him to.',
     points: [
       'Buying: tours, offers, inspections and escrow.',
       'Selling: pricing, prep, MLS listing and negotiation.',
@@ -39,7 +39,7 @@ export const alhambra: AgentCity = {
       },
       {
         kind: 'section',
-        h2: 'Buying in Alhambra: what to check',
+        h2: 'Buying with a buyer’s agent: what to check in Alhambra',
         list: [
           'Historic status. The city’s survey flagged 345 individual properties and eight possible historic districts. If a house is on the inventory, a remodel can trigger a historic review, so look it up before you make an offer.',
           'Age of the systems. In a 1930s house, ask your inspector about wiring, sewer line, foundation bolting and roof.',
@@ -51,7 +51,7 @@ export const alhambra: AgentCity = {
       { kind: 'cta', text: 'Found a house in Alhambra? Text Bao the address.' },
       {
         kind: 'section',
-        h2: 'Selling in Alhambra: price and paperwork',
+        h2: 'Selling with a seller’s agent: price and paperwork',
         list: [
           'Price: based on recent sales of similar homes nearby. For a rough starting point, the Census puts the median Alhambra home value at $857,800 (2020–2024), but tract, condition and permits move the number.',
           'Built before 1960: state law calls for a strapped water heater, an earthquake risk disclosure and the state’s earthquake safety guide for the buyer.',
@@ -73,7 +73,7 @@ export const alhambra: AgentCity = {
     ],
     faqH2: 'Alhambra buyer and seller questions',
     faq: [
-      ['Is Bao an agent or a broker?', 'He holds a California broker license (DRE #02014645) and works as a broker associate under Virchu Financial & Investment, the brokerage. You deal with Bao directly.'],
+      ['Is Bao a real estate agent or a broker?', 'Both. He holds a California broker license (DRE #02014645) and works as a broker associate under Virchu Financial & Investment, the brokerage. You deal with Bao directly.'],
       ['Can I remodel an older house in Alhambra?', 'Usually, but check the city’s Historic Resources Inventory first. Being on the survey is only information until you propose a major or minor alteration, and then the city assesses the property.'],
       ['Do I have to use Bao for the loan too?', 'No. You can hire him as your agent and borrow from any lender.'],
       ['Which parts of Alhambra does he cover?', 'All of it, in both ZIP codes: 91801 and 91803.'],
@@ -141,7 +141,7 @@ export const alhambra: AgentCity = {
     ],
     faqH2: 'Câu hỏi khi mua bán nhà ở Alhambra',
     faq: [
-      ['Bao là agent hay broker?', 'Bao có giấy phép broker của California (DRE #02014645) và làm broker associate tại Virchu Financial & Investment. Bạn làm việc trực tiếp với Bao.'],
+      ['Bao là chuyên viên địa ốc hay broker?', 'Cả hai. Bao có giấy phép broker của California (DRE #02014645) và làm broker associate tại Virchu Financial & Investment. Bạn làm việc trực tiếp với Bao.'],
       ['Tôi có được sửa nhà cũ ở Alhambra không?', 'Thường là được, nhưng nên xem danh sách Historic Resources Inventory của thành phố trước. Có tên trong khảo sát chỉ là thông tin, cho đến khi bạn xin sửa đổi lớn hoặc nhỏ thì thành phố mới đánh giá căn nhà.'],
       ['Tôi có phải vay tiền qua Bao không?', 'Không. Bạn có thể nhờ Bao làm agent và vay ở bất kỳ nơi nào.'],
       ['Bao phục vụ khu nào ở Alhambra?', 'Toàn thành phố, cả hai mã ZIP 91801 và 91803.'],

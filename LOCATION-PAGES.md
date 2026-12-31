@@ -2,7 +2,8 @@
 
 One page per city at `/real-estate/<slug>/` with a Vietnamese twin at `/vi/real-estate/<slug>/`.
 It covers realtor, buyer's agent, seller's agent, broker and Vietnamese-speaking agent on ONE page. Never make a page per service per city: Google treats that as doorway or scaled content.
-Mortgage searches belong to the existing `/areas/<slug>/` page, so keep loan content short here.
+These pages are about the REALTOR / REAL ESTATE AGENT service only (John, 2026-12-31). Every city already has a mortgage broker page at `/areas/<slug>/`, so no loan sections here: one short mention that Bao can also arrange the loan, plus the link to that page.
+Use each of these naturally at least once: realtor, real estate agent, buyer's agent, seller's agent, broker, Vietnamese-speaking agent (Vietnamese: realtor, chuyên viên địa ốc, môi giới). No repeating them for its own sake.
 
 ## Queue
 | City | Status | Overlap EN / VI |
