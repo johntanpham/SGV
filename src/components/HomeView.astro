@@ -3,6 +3,7 @@ import { agent, brokerage, formatPhone, telHref } from '../config/site';
 import { t, viPath, type Lang } from '../i18n/strings';
 import { cities } from '../data/cities';
 import Faq from './Faq.astro';
+import { agentCityLinks } from '../lib/agent-city-links';
 
 export interface HomeContent {
   eyebrow: string;
@@ -23,6 +24,9 @@ export interface HomeContent {
   faqH2: string;
   faq: [string, string][];
   allAreas: string;
+  realtorH2: string;
+  realtorIntro: string;
+  realtorAll: string;
 }
 interface Props {
   c: HomeContent;
@@ -111,6 +115,15 @@ const cityHref = (slug: string) => (lang === 'vi' ? viPath(`/areas/${slug}/`) : 
     <ul class="city-list">
       {cities.map((c) => <li><a href={cityHref(c.slug)}>{c.name}</a></li>)}
       <li><a href={lang === 'vi' ? '/vi/areas/' : '/areas/'}>{c.allAreas}</a></li>
+    </ul>
+  </section>
+
+  <section class="wrap">
+    <h2>{c.realtorH2}</h2>
+    <p>{c.realtorIntro}</p>
+    <ul class="city-list">
+      {agentCityLinks(lang).map((a) => <li><a href={a.href}>{a.label}</a></li>)}
+      <li><a href={lang === 'vi' ? '/vi/real-estate/' : '/real-estate/'}>{c.realtorAll}</a></li>
     </ul>
   </section>
 

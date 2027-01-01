@@ -5,7 +5,7 @@ import CtaBand from './CtaBand.astro';
 import { serviceContent } from '../content/services';
 import { t, type Lang } from '../i18n/strings';
 import { ids, canonicalUrl, faqLd } from '../lib/seo';
-import { agentCities } from '../content/agent-cities';
+import { agentCityLinks } from '../lib/agent-city-links';
 
 interface Props {
   id: 'realtor' | 'sell' | 'buy' | 'loan';
@@ -16,6 +16,10 @@ const c = serviceContent(id, lang);
 const tr = t(lang);
 const home = lang === 'vi' ? '/vi/' : '/';
 const crumbs = [{ name: tr.home, path: home }, ...(c.parent ? [c.parent] : []), { name: c.crumb, path: c.path }];
+/** On the realtor page, the city links sit right after the selling and buying sections. */
+const sectionAt = c.blocks.flatMap((b, i) => (b.kind === 'section' ? [i] : []));
+const cityAt = id === 'realtor' ? sectionAt[2] : -1;
+const cityLinks = agentCityLinks(lang);
 const schema = [
   {
     '@type': 'Service',
@@ -34,8 +38,15 @@ const schema = [
   <article class="wrap svc">
     <h1>{c.h1}</h1>
     <p class="lead">{c.lead}</p>
-    {c.blocks.map((b, i) =>
-      b.kind === 'cta' ? (
+    {c.blocks.map((b, i) => (
+      <>
+      {i === cityAt && (
+        <section aria-labelledby="by-city">
+          <h2 id="by-city">{lang === 'vi' ? 'Realtor theo thành phố' : 'Realtor by city'}</h2>
+          <ul class="pills">{cityLinks.map((a) => <li><a href={a.href}>{a.label}</a></li>)}</ul>
+        </section>
+      )}
+      {b.kind === 'cta' ? (
         <CtaBand text={b.text} lang={lang} />
       ) : (
         <section aria-labelledby={`s${i}`}>
@@ -45,14 +56,14 @@ const schema = [
           {b.steps && <ol class="steps">{b.steps.map((x) => <li>{x}</li>)}</ol>}
           {b.link && <p><a class="more" href={b.link.href}>{b.link.label} →</a></p>}
         </section>
-      ),
-    )}
+      )}
+      </>
+    ))}
     <Faq heading={c.faqH2} items={c.faq} />
     <section aria-labelledby="related">
       <h2 id="related">{c.relatedH2}</h2>
       <ul class="pills">
         {c.related.map((r) => <li><a href={r.href}>{r.label}</a></li>)}
-        {id === 'realtor' && agentCities.map((a) => <li><a href={`${c.path}${a.slug}/`}>{lang === 'vi' ? `Realtor ở ${a.name}` : `${a.name} realtor`}</a></li>)}
       </ul>
     </section>
     <CtaBand text={c.h1} lang={lang} strong />
