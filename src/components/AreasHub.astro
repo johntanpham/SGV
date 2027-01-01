@@ -6,6 +6,7 @@ import { loanLimits, hop } from '../data/loan-limits';
 import { t, viPath, checkedOn, type Lang } from '../i18n/strings';
 import Faq from './Faq.astro';
 import { faqLd } from '../lib/seo';
+import { agentCityBySlug } from '../content/agent-cities';
 
 interface Props {
   lang: Lang;
@@ -74,6 +75,10 @@ const faq: [string, string][] = vi
             <p>{copy.value}: <strong>{usd(c.medianValue)}</strong></p>
             <p>{copy.owners}: <strong>{c.ownerRate}%</strong></p>
             <p class="hop">{f.inHop ? copy.hopYes : copy.hopNo}</p>
+            <p class="links">
+              <a href={p(`/areas/${c.slug}/`)}>{vi ? `Vay mua nhà ở ${c.name}` : `${c.name} home loans`}</a>
+              {agentCityBySlug[c.slug] && <a href={p(`/real-estate/${c.slug}/`)}>{vi ? `Realtor ở ${c.name}` : `Realtor in ${c.name}`}</a>}
+            </p>
           </li>
         );
       })}
@@ -118,6 +123,17 @@ const faq: [string, string][] = vi
   .hop {
     font-size: 0.875rem;
     color: var(--ink-soft);
+  }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.25rem;
+  }
+  .links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 600;
   }
   .source {
     line-height: 1.9;

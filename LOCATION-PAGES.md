@@ -27,6 +27,9 @@ Use each of these naturally at least once: realtor, real estate agent, buyer's a
 7. No interest rates, no "best", no guarantees. No em dashes.
 8. Run the unslop checks, then all tests, then look at phone (390px) and desktop screenshots.
 
+## Links to city pages
+Adding a city to `index.ts` links it automatically from the home page ("Realtor by city"), the realtor page, the Areas page, the footer, its own loan page and the other city pages. Nothing to edit by hand. The menu bar stays as it is.
+
 ## How to add a city
 Create `src/content/agent-cities/<slug>.ts` (copy the shape of `alhambra.ts`, not its wording), add it to `index.ts`, then:
 `npm run build && npm run typecheck && npm run audit:seo && node scripts/city-overlap.mjs && npx playwright test -g "real-estate"`
