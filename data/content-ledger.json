@@ -12,7 +12,7 @@
     "lastmod": "2026-12-31"
   },
   "https://sangabrielvalleymortgagebroker.com/areas/": {
-    "hash": "336c49372d7c4dac",
+    "hash": "089e5827fb0dcf0c",
     "lastmod": "2027-01-01"
   },
   "https://sangabrielvalleymortgagebroker.com/areas/monterey-park/": {
@@ -24,8 +24,8 @@
     "lastmod": "2026-12-31"
   },
   "https://sangabrielvalleymortgagebroker.com/areas/san-gabriel/": {
-    "hash": "5a1e3f266574b05d",
-    "lastmod": "2026-12-31"
+    "hash": "b9d672fbba41bab9",
+    "lastmod": "2027-01-01"
   },
   "https://sangabrielvalleymortgagebroker.com/areas/temple-city/": {
     "hash": "a3f2840f9979eca4",
@@ -36,7 +36,7 @@
     "lastmod": "2026-12-31"
   },
   "https://sangabrielvalleymortgagebroker.com/": {
-    "hash": "b676836e33d5963b",
+    "hash": "230b44d761282654",
     "lastmod": "2027-01-01"
   },
   "https://sangabrielvalleymortgagebroker.com/vi/areas/alhambra/": {
@@ -52,7 +52,7 @@
     "lastmod": "2026-12-31"
   },
   "https://sangabrielvalleymortgagebroker.com/vi/areas/": {
-    "hash": "0a3c56f644d9f126",
+    "hash": "c60bf27313498902",
     "lastmod": "2027-01-01"
   },
   "https://sangabrielvalleymortgagebroker.com/vi/areas/monterey-park/": {
@@ -64,8 +64,8 @@
     "lastmod": "2026-12-31"
   },
   "https://sangabrielvalleymortgagebroker.com/vi/areas/san-gabriel/": {
-    "hash": "1319c435c5efc670",
-    "lastmod": "2026-12-31"
+    "hash": "8505492fcd623faf",
+    "lastmod": "2027-01-01"
   },
   "https://sangabrielvalleymortgagebroker.com/vi/areas/temple-city/": {
     "hash": "e5b92cba099ceb2b",
@@ -76,7 +76,7 @@
     "lastmod": "2026-12-31"
   },
   "https://sangabrielvalleymortgagebroker.com/vi/": {
-    "hash": "798385ad9a6bd7b6",
+    "hash": "f2c97a705c633ed4",
     "lastmod": "2027-01-01"
   },
   "https://sangabrielvalleymortgagebroker.com/loan-officer/": {
@@ -88,7 +88,7 @@
     "lastmod": "2026-11-11"
   },
   "https://sangabrielvalleymortgagebroker.com/real-estate/": {
-    "hash": "a00014df91482b97",
+    "hash": "192e680db38216fd",
     "lastmod": "2027-01-01"
   },
   "https://sangabrielvalleymortgagebroker.com/real-estate/sell/": {
@@ -104,7 +104,7 @@
     "lastmod": "2026-11-11"
   },
   "https://sangabrielvalleymortgagebroker.com/vi/real-estate/": {
-    "hash": "4ca8d69fcb7ec51a",
+    "hash": "c101184dffb560a9",
     "lastmod": "2027-01-01"
   },
   "https://sangabrielvalleymortgagebroker.com/vi/real-estate/sell/": {
@@ -144,11 +144,19 @@
     "lastmod": "2026-11-12"
   },
   "https://sangabrielvalleymortgagebroker.com/real-estate/alhambra/": {
-    "hash": "8f4d3bb83d5bc75b",
-    "lastmod": "2026-12-31"
+    "hash": "b20c4331d2f1c95f",
+    "lastmod": "2027-01-01"
   },
   "https://sangabrielvalleymortgagebroker.com/vi/real-estate/alhambra/": {
-    "hash": "3884ae403ab71538",
-    "lastmod": "2026-12-31"
+    "hash": "109c19dda0f3815d",
+    "lastmod": "2027-01-01"
+  },
+  "https://sangabrielvalleymortgagebroker.com/real-estate/san-gabriel/": {
+    "hash": "70b44113cf8535d8",
+    "lastmod": "2027-01-01"
+  },
+  "https://sangabrielvalleymortgagebroker.com/vi/real-estate/san-gabriel/": {
+    "hash": "1de4c2923e82391b",
+    "lastmod": "2027-01-01"
   }
 }
