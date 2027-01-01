@@ -9,7 +9,7 @@ Use each of these naturally at least once: realtor, real estate agent, buyer's a
 | City | Status | Overlap EN / VI |
 |---|---|---|
 | Alhambra | Published 2026-12-30 | see `node scripts/city-overlap.mjs` |
-| San Gabriel | todo | |
+| San Gabriel | Published 2027-01-01 | EN 1.8% (5-word), 3.7% (3-word); VI 1.6%, 4.6% |
 | Rosemead | todo | |
 | El Monte | todo | |
 | Monterey Park | todo | |
